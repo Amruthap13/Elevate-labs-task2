@@ -30,10 +30,6 @@ The instance was used as the environment for installing Jenkins and Docker and d
 
 The required network access was configured to access Jenkins and the deployed application.
 
-**Screenshot:**
-
-[![AWS EC2 Instance](images/01-aws-ec2-instance.png)](images/01-aws-ec2-instance.png)
-
 ### Step 2: Jenkins Installation and Configuration
 
 Jenkins was installed on the Ubuntu EC2 instance.
@@ -43,10 +39,6 @@ After installation, Jenkins was accessed through its web interface using the EC2
 A Jenkins pipeline job named `nodejs-cicd-pipeline` was created and configured to retrieve the source code from the GitHub repository.
 
 The pipeline was configured to use the `main` branch and the `Jenkinsfile` stored in the repository.
-
-**Screenshot:**
-
-[![Jenkins Dashboard](images/02-jenkins-dashboard.png)](images/02-jenkins-dashboard.png)
 
 ### Step 3: GitHub Repository Setup
 
@@ -127,10 +119,6 @@ nodejs-demo-app:${BUILD_NUMBER}
 
 The application container listens on port 3000, which is mapped to port 80 on the EC2 host.
 
-**Screenshot:**
-
-[![GitHub Jenkinsfile](images/05-github-jenkinsfile.png)](images/05-github-jenkinsfile.png)
-
 ### Step 6: Pipeline Execution
 
 The Jenkins pipeline was executed successfully.
@@ -143,14 +131,6 @@ The pipeline performed the following operations:
 4. Deployed the application container.
 
 All four stages completed successfully.
-
-**Screenshot:**
-
-[![Jenkins Pipeline Stages](images/03-jenkins-pipeline-stages.png)](images/03-jenkins-pipeline-stages.png)
-
-**Console Output:**
-
-[![Jenkins Console Output](images/04-jenkins-console-output.png)](images/04-jenkins-console-output.png)
 
 ### Step 7: Docker Deployment Verification
 
@@ -166,19 +146,11 @@ This command displays the running Docker containers and their port mappings.
 
 The Node.js application container was verified as running.
 
-**Screenshot:**
-
-[![Docker Container Running](images/06-docker-container-running.png)](images/06-docker-container-running.png)
-
 ### Step 8: Application Verification
 
 The deployed application was accessed through a web browser using the EC2 public IP address.
 
 The application was successfully accessible through port 80.
-
-**Screenshot:**
-
-[![Deployed Web Application](images/07-deployed-web-application.png)](images/07-deployed-web-application.png)
 
 ## 4. CI/CD Workflow
 
